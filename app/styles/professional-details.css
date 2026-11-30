@@ -46,3 +46,31 @@ button:focus-visible,a:focus-visible{outline:2px solid #fff;outline-offset:5px}
 @media(prefers-reduced-motion:reduce){
  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
+
+.hero-degree-short { display: none; }
+.hero-degree-full, .hero-degree-short { text-transform: uppercase; }
+
+.document-example { margin-block: 1.5rem 2rem; }
+.document-example blockquote {
+  margin: .75rem 0;
+  padding-left: 1rem;
+  border-left: 2px solid currentColor;
+}
+.document-example .document-source {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.document-example .pill { margin-top: .75rem; }
+
+@media (max-width: 700px) {
+  .hero-degree-full { display: none; }
+  .hero-degree-short { display: inline; }
+  .hero, .hero-content { min-height: auto; }
+  .hero-content {
+    height: auto;
+    justify-content: flex-start;
+    padding-top: clamp(7rem, 17svh, 9rem);
+    padding-bottom: 6.5rem;
+  }
+  .hero-eyebrow { font-size: .65rem; }
+}
